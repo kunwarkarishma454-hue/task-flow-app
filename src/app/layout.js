@@ -42,23 +42,26 @@ export const metadata = {
   icons: {
     icon: "/icon.webp",
     shortcut: "/icon.webp",
-    
   },
 
   openGraph: {
     title: "Task-Flow",
     description:
       "Manage your daily tasks with a clean and modern interface.",
-    url: "https://taskflow.com",
+
+    url: "https://task-flow-app-six-ruddy.vercel.app",
+
     siteName: "Task-Flow",
+
     images: [
       {
-        url: "/logo.webp",
+        url: "/og-image.webp",
         width: 1200,
         height: 630,
-        alt: "Task-Flow",
+        alt: "Task-Flow - Task Management App",
       },
     ],
+
     locale: "en_US",
     type: "website",
   },
@@ -67,12 +70,14 @@ export const metadata = {
     card: "summary_large_image",
     title: "Task-Flow",
     description: "Boost your productivity with Task-Flow.",
-    images: ["/logo.webp"],
+    images: ["/og-image.webp"],
   },
 
   category: "Productivity",
 
-  metadataBase: new URL("https://taskflow.com"),
+  metadataBase: new URL(
+    "https://task-flow-app-six-ruddy.vercel.app"
+  ),
 };
 
 export default function RootLayout({ children }) {
